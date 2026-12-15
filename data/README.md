@@ -16,7 +16,7 @@ World totals for 2023 of DALYs (disability-adjusted life years: healthy years lo
 
 Three files made by `scripts/income_by_exclusion.py`, for the real-data version of the falling line.
 
-- **`income_by_exclusion_1960_2019.csv`:** for each year, the median income per person in each quarter of countries, with each country's 1960 income set to 1.
+- **`income_by_exclusion_1960_2019.csv`:** for each year, the median income per person in each quarter of countries, with each country's 1960 income set to 1. A fifth column, `other_110_countries`, is the median of all countries outside the most-excluding quarter: the second line of the animation.
 - **`exclusion_growth_by_country.csv`:** one row per country: average exclusion, its quarter, income per person in 1960 and 2019, the multiple and average yearly growth.
 - **`exclusion_growth_summary.csv`:** correlations and regressions for the main measure and four other kinds of exclusion.
 
@@ -25,7 +25,7 @@ Three files made by `scripts/income_by_exclusion.py`, for the real-data version 
 **Countries.** The 147 countries with both measures in every year from 1960 to 2019, split into four quarters of 36 or 37 by average exclusion. Countries without a full record (many formed after 1960) are left out.
 
 **Findings.**
-- Median income per person in the most-excluding quarter grew 1.9 times from 1960 to 2019; in the other quarters, 2.8 to 3.9 times. Median yearly growth: 1.1% against 1.7% to 2.3%.
+- Median income per person in the most-excluding quarter grew 1.9 times from 1960 to 2019; in the other quarters, 2.8 to 3.9 times. Taken together, the other 110 countries grew 3.4 times. The two lines move together until the late 1970s, part in the 1980s, when the most-excluding group's income fell back, and stay apart through 2019. Median yearly growth: 1.1% against 1.7% to 2.3%.
 - The correlation between average exclusion and yearly growth across countries is −0.30: moderate, not strong. It is similar for exclusion by gender (−0.30), political group (−0.26), economic class (−0.38) and place (−0.37).
 - It holds after accounting for each country's income in 1960 (poorer countries tend to grow faster): moving from no exclusion to full exclusion goes with about 2.2 percentage points less growth a year (standard error 0.44).
 - Exclusion measured in 1960 alone, before the growth it is compared with, shows a weaker but similar link (correlation −0.21).
