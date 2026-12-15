@@ -71,6 +71,11 @@ d["quarter"] = d["country_text_id"].map(c.set_index("country_text_id")["quarter"
 paths = d.groupby(["year", "quarter"], observed=True)["income_index"].median().unstack()
 paths = paths[labels].round(3)
 paths.columns = [f"{q.lower().replace(' ', '_')}" for q in labels]
+# The animation's second line: every country outside the most-excluding quarter.
+rest = d[d["quarter"] != "Most exclusion"]
+paths[f"other_{rest['country_text_id'].nunique()}_countries"] = (
+    rest.groupby("year")["income_index"].median().round(3)
+)
 paths.to_csv("data/income_by_exclusion_1960_2019.csv")
 
 
