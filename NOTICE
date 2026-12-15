@@ -8,3 +8,11 @@ Data in data/income_by_exclusion_1960_2019.csv, data/exclusion_growth_by_country
 data/exclusion_growth_summary.csv is derived from the V-Dem Country-Year dataset v16
 (Coppedge et al., V-Dem Institute, https://v-dem.net), licensed CC BY-SA 4.0, including
 GDP per capita estimates by Fariss et al. These derived files are shared under CC BY-SA 4.0.
+
+Data in data/wittgens_2022_odds_ratios.csv is taken from Wittgens C, Fischer MM, Buspavanich P,
+Theobald S, Schweizer K, Trautmann S. Mental health in people with minority sexual orientations:
+A meta-analysis of population-based studies. Acta Psychiatrica Scandinavica 2022;145:357-372,
+doi:10.1111/acps.13405, licensed CC BY.
+
+World income per person and world GDP for 2023 come from the World Bank, World Development
+Indicators (NY.GDP.PCAP.CD, NY.GDP.MKTP.CD), licensed CC BY 4.0.
