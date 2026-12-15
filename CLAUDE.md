@@ -4,7 +4,7 @@ Read this before working in the repository. It records the project's purpose and
 
 ## Intention
 
-The project makes short animations, and publishes the data behind them, on what a country loses when its laws and institutions shut people out. It starts with the exclusion of LGBT people and the costs that research has measured: in education, employment, health and emigration. Its readers are a general audience first, then the researchers, advocates and policymakers who work on these questions. The project is not concerned with earning income; its aim is to provide value to those readers.
+The project makes short animations on what a country loses when its laws and institutions shut people out, and publishes the data behind those that use data. It starts with the exclusion of LGBT people and the costs that research has measured: in education, employment, health and emigration. The project began with the sources behind *Tourism Dollars = Classroom Dollars*, now listed in `SOURCES.md`; M.V. Lee Badgett's World Bank case study (2014) is a main source for the real-data work. Its readers are a general audience first, then the researchers, advocates and policymakers who work on these questions. The project is not concerned with earning income; its aim is to provide value to those readers.
 
 Before adding a figure, scene, chart or piece, check it against these questions:
 
@@ -21,11 +21,12 @@ If a change fails one of these, raise it before building rather than working aro
 - **No country is named in an animation's narrative.** The argument applies to exclusion anywhere. Countries may appear in the source list and in the data files. A figure taken from one country's case study is described by what it measures ("in one large economy, an estimated…"), not by the country's name.
 - **No politicians or lawmakers are named.** Refer to the law, the session or the vote, not the people.
 - **Neutral, accurate terms.** LGBT people, sexual minorities and gender minorities, as the source uses them; say which group a figure covers (a wage gap for gay men is not a gap for all LGBT people).
-- **The illustrative piece stays as it is.** *Tourism Dollars = Classroom Dollars* (2026) uses no real data and says so. New pieces use real data and say that too.
+- **Two kinds of piece, always labeled.** A *real-data* piece shows published figures, each sourced and rated. An *illustrative* piece shows no values at all, for dramatic effect only: its axes and shapes carry no numbers, and both the piece and its description say so, for example "Illustrative: no data used. For dramatic effect only." An illustrative piece never shows a number, a scale or a chart that could be read as data. *Tourism Dollars = Classroom Dollars* (2026) is the first illustrative piece and stays as it is.
+- **Illustrative pieces still rest on sources.** The argument an illustrative piece makes comes from the sources in `SOURCES.md`, listed with the piece.
 
 ## Reliability
 
-Every figure used gets a rating in `SOURCES.md`, with the reason for it:
+Every figure used in a real-data piece gets a rating in `SOURCES.md`, with the reason for it:
 
 - **High**: official or comprehensive data, regularly updated, consistent across countries (for example the ILGA World Database for laws, the Global Burden of Disease for disease totals).
 - **Medium**: sound research with known gaps, such as a meta-analysis built mostly on data from rich countries.
@@ -49,7 +50,7 @@ A Low figure can still be used, but only with its assumptions stated next to it,
 
 ## Code and repository
 
-- `media/` holds finished videos and their posters. `SOURCES.md` lists every source with its rating.
+- `media/` holds finished videos and their posters, real-data and illustrative alike; each piece's README entry says which kind it is. `SOURCES.md` lists every source: those the project began with, and those behind the real-data work, with their ratings.
 - Data the animations draw on will live in `data/`, each file documented with its source link, year and license.
 - The portfolio site (`ksekyere/ksekyere.github.io`) presents the pieces. Figures there come from this repository; note the commit they come from.
 - Videos are 1920×1080, 30 frames per second, and must also read on a phone screen: large type, few words per frame.

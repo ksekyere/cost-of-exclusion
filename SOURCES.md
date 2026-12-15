@@ -1,10 +1,44 @@
 # Sources
 
-Every source considered for the real-data animation, with how reliable it is and why. Ratings follow `CLAUDE.md`: **High** = official or comprehensive data, regularly updated; **Medium** = sound research with known gaps; **Low** = scarce data, a projection, or an estimate resting on stated assumptions.
+The project began with the sources behind *Tourism Dollars = Classroom Dollars* (2026), listed first below. M.V. Lee Badgett's World Bank case study (2014) is a main source for the real-data work, and the inventory after it lists every other source considered for that work.
 
-Status: **checked** means the figure quoted here was read in the source itself; **to check** means it still has to be.
+Ratings follow `CLAUDE.md`: **High** = official or comprehensive data, regularly updated; **Medium** = sound research with known gaps; **Low** = scarce data, a projection, or an estimate resting on stated assumptions. Status: **checked** means the figure quoted here was read in the source itself; **to check** means it still has to be. A source from the first list needs a rating and a check before any of its figures appears in a real-data piece.
 
-## Main source
+## Where the project began
+
+These are the sources for *Tourism Dollars = Classroom Dollars*, as presented on the portfolio site (<https://ksekyere.github.io/#work/tourism-dollars>). Countries are named here, as sources; they are not named in any piece's narrative.
+
+### The story
+
+- **BBC interview with one of the bill's co-authors**, by BBC religion editor Aleem Maqbool (YouTube): <https://www.youtube.com/watch?v=vCN2SOVlLZI>. It includes the man who says he is afraid to live in his own country, where the piece began.
+- **Recording of the 2026 parliamentary session** (YouTube, from 1:41:00): <https://www.youtube.com/watch?v=mhxYhI2TS_4&t=6060s>. Source of the audio.
+- **"Ghana's parliament passes anti-LGBTQ+ bill"**, BBC News, 30 May 2026: <https://www.bbc.com/news/articles/c5yedendprko>. It also reports similar laws elsewhere.
+
+### What inclusion gains, and exclusion costs
+
+| Region | Source | Finding as quoted on the site | Kind of evidence |
+|---|---|---|---|
+| Global | Badgett, Waaldijk & van der Meulen Rodgers, "The relationship between LGBT inclusion and economic development: Macro-level evidence", *World Development*, 2019 ([summary](https://www.umass.edu/news/article/new-study-finds-countries-more-rights-lgb)) | Across 132 countries, 1966–2011, each additional legal right for LGB people was associated with GDP per person about $2,000 higher | Peer-reviewed study; association, not cause |
+| North America | Williams Institute, UCLA, May 2020 ([press release](https://williamsinstitute.law.ucla.edu/press/impact-ss-weddings-press-release)) | Weddings of about 293,000 couples in five years after 2015 generated about $244 million in state and local taxes and supported 45,000 jobs for a year | Research institute estimate |
+| Europe | Open for Business with SIX, *Swiss Market Leaders*, 2025 ([reports](https://www.open-for-business.org/our-reports)) | Top-quarter companies for LGBTQ+ inclusion transparency averaged 26.2% return on equity, against 18.2% in the bottom quarter | Business coalition report; correlation, not cause |
+| Asia | Veilleux, "Thailand sells pride to counter prejudice", East Asia Forum, 2025 ([article](https://eastasiaforum.org/2025/08/08/thailand-sells-pride-to-counter-prejudice/)) | Tourism Authority estimate: LGBTQ+ visitors bring in $1.5 billion a year | Government agency estimate, reported |
+| Oceania | Murphy, "The $650 million marriage equality present", ANZ, 2017 ([article](https://www.anz.com.au/bluenotes/2017/11/the-650-million-marriage-equality-present/)) | At least A$650 million in extra wedding spending in the first year | Bank economists' estimate |
+| South America | Badgett, Nezhad, Waaldijk & van der Meulen Rodgers, Williams Institute, 2014 ([PDF](https://williamsinstitute.law.ucla.edu/wp-content/archive/LGBT-Inclusion-Economic-Dev-Nov-2014.pdf)) | Across 39 emerging economies, each additional right associated with GDP per person about $320 higher | Research institute study; association, not cause |
+| Africa | Same 2014 study | South Africa was the only country in it with all eight rights measured, by 2007 | Research institute study |
+| Africa | Open for Business, reported by [Bloomberg, 9 October 2024](https://www.bloomberg.com/news/articles/2024-10-09/anti-lgbtq-laws-cost-uganda-1-6-billion-in-12-months-study-finds) | One country's 2023 law cost it up to $1.6 billion in its first year | Advocacy coalition estimate |
+| Africa | [Al Jazeera, 9 August 2023](https://www.aljazeera.com/economy/2023/8/9/world-bank-halts-new-loans-to-uganda-over-anti-lgbtq-law) | The World Bank halted new loans after the law passed | News report of an event |
+| Africa | [Africanews, 4 March 2024](https://www.africanews.com/amp/2024/03/04/ghana-finance-ministry-warns-country-stands-to-lose-38-billion-over-controversial-anti-lgb) | A finance ministry warned an earlier version of a law could cost $3.8 billion in World Bank financing | Government warning, reported |
+
+### The cost of excluding any group
+
+- **Institutions.** [2024 Nobel Memorial Prize in Economic Sciences](https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/), Acemoglu, Johnson and Robinson; and Acemoglu and Robinson, *Why Nations Fail* (2012), the main inspiration for the illustrative piece.
+- **Conflict.** [*Pathways for Peace*](https://www.worldbank.org/en/topic/fragilityconflictviolence/publication/pathways-for-peace-inclusive-approaches-to-preventing-violent-conflict), United Nations and World Bank, 2018: prevention would save an estimated $5 billion to $70 billion a year.
+- **Gender.** [World Bank, May 2018](https://www.worldbank.org/en/news/press-release/2018/05/30/globally-countries-lose-160-trillion-in-wealth-due-to-earnings-gaps-between-women-and-men): $160 trillion in wealth lost to earnings gaps between women and men.
+- **Race.** [*Closing the Racial Inequality Gaps*](https://www.citigroup.com/global/insights/citigps/closing-the-racial-inequality-gaps-20200922), Citi GPS, 2020: an estimated $16 trillion over 20 years in the US.
+- **Disability.** [*The Price of Exclusion*](https://www.ilo.org/publications/price-exclusion-executive-summary-economic-consequences-excluding-people), International Labour Organization, 2009: 3% to 7% of GDP in the countries studied.
+- **More research.** [Open for Business reports](https://www.open-for-business.org/our-reports) estimate the cost of excluding LGBT+ people country by country.
+
+## Main source for the real-data work
 
 **M.V. Lee Badgett, *The Economic Cost of Stigma and the Exclusion of LGBT People: A Case Study of India*, World Bank, 2014.** Working paper 94040. CC BY 3.0 IGO. <https://hdl.handle.net/10986/21515>
 
@@ -36,7 +70,3 @@ Figures from outside the final report, to attribute exactly as below:
 | 5c | Emigration | No systematic data found | — | Low | Scattered surveys and advocacy estimates | — |
 | 5d | Health burden (DALYs) | Global Burden of Disease 2023, IHME | 204 countries, 1990–2023 | High for disease totals; Low for the share caused by exclusion | That share has to be assumed. Non-commercial license; free account needed | to check |
 | 5d | HIV among gay men and other men who have sex with men | UNAIDS AIDSinfo and Key Populations Atlas | Reporting countries, yearly | Medium | Population size estimates are often sub-national, which limits comparison | to check |
-
-## Sources for the illustrative piece
-
-*Tourism Dollars = Classroom Dollars* (2026) and its sources are presented on the portfolio site: <https://ksekyere.github.io/#work/tourism-dollars>.
