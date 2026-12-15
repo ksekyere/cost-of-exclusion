@@ -1,0 +1,12 @@
+measure,cause,world_number,world_rate_per_100k,countries,share_of_all_cause_dalys_pct
+dalys,Depressive disorders,55987223,694.7,204,2.0
+dalys,Anxiety disorders,55325981,686.5,204,1.98
+dalys,Self-harm,35200849,436.8,204,1.26
+dalys,Drug use disorders,17567988,218.0,204,0.63
+dalys,All causes,2796848941,34701.9,204,100.0
+deaths,Self-harm,767050,9.5,204,
+deaths,Drug use disorders,172441,2.1,204,
+deaths,All causes,59988737,744.3,204,
+ylls,Self-harm,34353889,426.2,204,
+ylls,Drug use disorders,7963592,98.8,204,
+ylls,All causes,1807348939,22424.7,204,
