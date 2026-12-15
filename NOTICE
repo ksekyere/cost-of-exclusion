@@ -3,3 +3,8 @@ Global Burden of Disease Collaborative Network. Global Burden of Disease Study 2
 Seattle, United States: Institute for Health Metrics and Evaluation (IHME), 2024.
 Available from https://vizhub.healthdata.org/gbd-results/.
 IHME data is used under its terms for non-commercial use, with attribution.
+
+Data in data/income_by_exclusion_1960_2019.csv, data/exclusion_growth_by_country.csv and
+data/exclusion_growth_summary.csv is derived from the V-Dem Country-Year dataset v16
+(Coppedge et al., V-Dem Institute, https://v-dem.net), licensed CC BY-SA 4.0, including
+GDP per capita estimates by Fariss et al. These derived files are shared under CC BY-SA 4.0.
