@@ -1,0 +1,11 @@
+condition,group,odds_ratio,ci_low,ci_high,effect_sizes_k,trim_and_fill_corrected
+depression,lesbian_gay,1.97,1.76,2.19,26,yes
+anxiety,lesbian_gay,2.24,1.76,2.86,14,yes
+alcohol_use_disorder,lesbian_gay,1.97,1.50,2.59,21,yes
+suicidality,lesbian_gay,2.89,2.41,3.38,16,no
+any_disorder,lesbian_gay,2.16,1.94,2.41,,yes
+depression,bisexual,2.70,2.32,3.14,18,yes
+anxiety,bisexual,2.87,1.65,4.09,5,no
+alcohol_use_disorder,bisexual,1.50,1.17,1.82,13,no
+suicidality,bisexual,4.81,3.63,5.99,7,no
+any_disorder,bisexual,2.78,2.34,3.21,,no
