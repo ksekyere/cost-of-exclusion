@@ -67,3 +67,12 @@ An estimate of the yearly health cost of exclusion, made by `scripts/health_cost
 - **World totals.** Badgett applies the method country by country; using world totals and world income per person is a simplification.
 
 **How it compares.** Badgett's own back-of-the-envelope figure for all costs in one large economy, which she says is not in her report, is 0.1% to 1.4% of GDP. This health-only estimate falls within that range.
+
+## animation/ticks.json
+
+Pixel positions used to build *Exclusion and Income, 1960–2019* in After Effects, made by `scripts/make_svg.py` from `income_by_exclusion_1960_2019.csv` (columns `other_110_countries` and `most_exclusion`).
+
+- **Frame:** 1920×1080; plot area from x = 240 to 1680 and y = 180 to 900.
+- **Scale:** 1960 to 2019 across, 1× to 3.5× up, shared by both lines; straight segments, no smoothing.
+- **Contents:** the x position of each decade and of 2019, the y position of each half step from 1× to 3.5×, and each line's 2019 end point (3.428 and 1.927), so labels made in After Effects line up with the lines.
+- **Rebuild:** `python3 -I scripts/make_svg.py data/income_by_exclusion_1960_2019.csv data/animation` writes `ticks.json` and `lines.svg`. `lines.svg` is not committed; the script recreates it. The script stops if any value falls outside the axis range.

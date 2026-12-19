@@ -21,7 +21,7 @@ If a change fails one of these, raise it before building rather than working aro
 - **No country is named in an animation's narrative.** The argument applies to exclusion anywhere. Countries may appear in the source list and in the data files. A figure taken from one country's case study is described by what it measures ("in one large economy, an estimated…"), not by the country's name.
 - **No politicians or lawmakers are named.** Refer to the law, the session or the vote, not the people.
 - **Neutral, accurate terms.** LGBT people, sexual minorities and gender minorities, as the source uses them; say which group a figure covers (a wage gap for gay men is not a gap for all LGBT people).
-- **Two kinds of piece, always labeled.** A *real-data* piece shows published figures, each sourced and rated. An *illustrative* piece shows no values at all, for dramatic effect only: its axes and shapes carry no numbers, and both the piece and its description say so, for example "Illustrative: no data used. For dramatic effect only." An illustrative piece never shows a number, a scale or a chart that could be read as data. *Tourism Dollars = Classroom Dollars* (2026) is the first illustrative piece and stays as it is.
+- **Two kinds of piece, always labeled.** A *real-data* piece shows published figures, each sourced and rated, with its sources and "association, not proof of cause" (where it applies) on screen; its README entry says it uses real data. An *illustrative* piece shows no values at all, for dramatic effect only: its axes and shapes carry no numbers, and both the piece and its description say so, for example "Illustrative: no data used. For dramatic effect only." An illustrative piece never shows a number, a scale or a chart that could be read as data. *Tourism Dollars = Classroom Dollars* (2026) is the first illustrative piece and stays as it is.
 - **Illustrative pieces still rest on sources.** The argument an illustrative piece makes comes from the sources in `SOURCES.md`, listed with the piece.
 
 ## Reliability
@@ -54,13 +54,15 @@ A Low figure can still be used, but only with its assumptions stated next to it,
 - Data the animations draw on will live in `data/`, each file documented with its source link, year and license.
 - The portfolio site (`ksekyere/ksekyere.github.io`) presents the pieces. Figures there come from this repository; note the commit they come from.
 - Videos are 1920×1080, 30 frames per second, and must also read on a phone screen: large type, few words per frame.
+- Each video's data lines come from a committed script that reads the committed data (for example `scripts/make_svg.py`), so anyone can rebuild them. Generated drawings (`lines.svg`) are not committed; the script recreates them. Each video has a storyboard in `storyboards/` that records what is on screen.
 - Update `README.md` with every new piece or change in method.
-- Footer and credits read "Maintained by Kofi Forkuo-Sekyere · Made with Claude".
+- **Credits.** Videos carry no credit line. Credit goes in the README, on the portfolio site and on any page that presents the work, in the form "Maintained by <name> · Made with Claude", where <name> is the project's maintainer or a collaborator the maintainer has authorized. "Made with Claude" is included where Claude helped make the work.
+- **Who can change the project.** The maintainer (currently Kofi Forkuo-Sekyere) and collaborators the maintainer has authorized. Collaborators follow this file like anyone else.
 
 ## Workflow
 
 - Changes go through a branch and a pull request. Group related changes into one pull request per piece of work; small fixes can ride along.
-- The maintainer reviews and merges. Do not merge, force-push or rewrite history without being asked.
+- The maintainer, or a collaborator the maintainer has authorized to do so, reviews and merges. Do not merge, force-push or rewrite history without being asked.
 - Before adding to a pull request's branch, check that the pull request is still open; if it has been merged, open a new one.
 - Commit messages and pull request descriptions say what changed and why, in plain language.
 
