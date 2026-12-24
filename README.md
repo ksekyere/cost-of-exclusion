@@ -23,7 +23,7 @@ Made with After Effects and GarageBand. The audio comes from a 2026 parliamentar
 - What is on screen, second by second: `storyboards/02-exclusion-and-income.md`.
 - Sources: V-Dem v16 (exclusion by social group) and Fariss et al. (GDP per capita), in `SOURCES.md`.
 
-Animated in After Effects; music is an original loop.
+Animated in After Effects. Music: a loop by [Ralph Farquhar](https://www.whosampled.com/Ralph-Farquhar/) (no samples).
 
 ## Two kinds of piece
 

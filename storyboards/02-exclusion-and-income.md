@@ -11,7 +11,7 @@ A record of the finished piece, `media/exclusion-and-income-1960-2019.mp4`. It r
 - **Orange line:** the most-excluding quarter of countries (37).
 - **White line:** the other 110 countries.
 
-**Music:** an original loop with deep bass and a funky bassline, in the spirit of underground 1990s rap. No words.
+**Music:** a loop by [Ralph Farquhar](https://www.whosampled.com/Ralph-Farquhar/), with deep bass and a funky bassline in the spirit of underground 1990s rap. No words. "Original" here means the loop uses no samples; the music is his work, not the project's.
 
 ## On screen for the whole piece
 
